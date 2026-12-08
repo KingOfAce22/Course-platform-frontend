@@ -20,7 +20,7 @@ import UserLayout from "./layouts/UserLayout";
 import AdminDashboard from "./pages/Admin/AdminDashboard";
 import AdminCourses from "./pages/Admin/AdminCourses";
 import AdminTransactions from "./pages/Admin/AdminTransactions";
-import Home from "./pages/home";
+import Home from "./pages/Home";
 import MyLearning from "./pages/MyLearning";
 import AboutUs from "./pages/AboutUs";
 import Contact from "./pages/Contact";
